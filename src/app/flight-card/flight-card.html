@@ -1,0 +1,15 @@
+<div class="card" [class.low-seats]="flight().seatsLeft < 5">
+  <div class="route">
+    <strong>{{ flight().origin }}</strong> → <strong>{{ flight().destination }}</strong>
+  </div>
+  <div class="meta">
+    {{ flight().airline }} · {{ flight().flightNo }}<br />
+    {{ flight().departure | date: 'MMM d, h:mm a' }} · {{ flight().durationMins }} min
+  </div>
+  <div class="footer">
+    <span class="price">{{ flight().price | currency: 'USD' }}</span>
+    @if (flight().seatsLeft < 5) { <span class="warn">Only {{ flight().seatsLeft }} left!</span>
+      }
+      <button (click)="onSelect()">Select</button>
+  </div>
+</div>

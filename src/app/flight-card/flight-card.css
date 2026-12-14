@@ -1,0 +1,41 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.card.low-seats {
+  border-color: #e67e22;
+}
+
+.route {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.meta {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.footer .price {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.footer .warn {
+  color: #e67e22;
+  font-size: 0.85rem;
+}
+
+.footer button {
+  margin-left: auto;
+}
